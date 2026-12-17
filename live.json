@@ -2,10 +2,10 @@
   {
     "slug": "exequiel",
     "platform": "kick",
-    "live": false,
+    "live": true,
     "viewers": 0,
     "thumb": null,
-    "updatedAt": "2026-12-17T16:47:22.138Z"
+    "updatedAt": "2026-12-17T20:50:09.996Z"
   },
   {
     "slug": "jwaken",
@@ -13,31 +13,7 @@
     "live": false,
     "viewers": 0,
     "thumb": null,
-    "updatedAt": "2026-12-17T16:47:22.161Z"
-  },
-  {
-    "slug": "ciro",
-    "platform": "kick",
-    "live": false,
-    "viewers": 0,
-    "thumb": null,
-    "updatedAt": "2026-12-17T16:47:22.180Z"
-  },
-  {
-    "slug": "ogsantiago",
-    "platform": "kick",
-    "live": false,
-    "viewers": 0,
-    "thumb": null,
-    "updatedAt": "2026-12-17T16:47:22.253Z"
-  },
-  {
-    "slug": "cotoov",
-    "platform": "kick",
-    "live": false,
-    "viewers": 0,
-    "thumb": null,
-    "updatedAt": "2026-12-17T16:47:22.263Z"
+    "updatedAt": "2026-12-17T20:50:10.016Z"
   },
   {
     "slug": "zerok",
@@ -45,15 +21,15 @@
     "live": false,
     "viewers": 0,
     "thumb": null,
-    "updatedAt": "2026-12-17T16:47:22.303Z"
+    "updatedAt": "2026-12-17T20:50:10.131Z"
   },
   {
-    "slug": "tatog2",
+    "slug": "ciro",
     "platform": "kick",
     "live": false,
     "viewers": 0,
     "thumb": null,
-    "updatedAt": "2026-12-17T16:47:22.388Z"
+    "updatedAt": "2026-12-17T20:50:10.132Z"
   },
   {
     "slug": "jeyciiv",
@@ -61,7 +37,7 @@
     "live": false,
     "viewers": 0,
     "thumb": null,
-    "updatedAt": "2026-12-17T16:47:22.395Z"
+    "updatedAt": "2026-12-17T20:50:10.235Z"
   },
   {
     "slug": "yxnsi",
@@ -69,15 +45,31 @@
     "live": false,
     "viewers": 0,
     "thumb": null,
-    "updatedAt": "2026-12-17T16:47:22.428Z"
+    "updatedAt": "2026-12-17T20:50:10.256Z"
   },
   {
-    "slug": "peppalex",
+    "slug": "ogsantiago",
     "platform": "kick",
     "live": false,
     "viewers": 0,
     "thumb": null,
-    "updatedAt": "2026-12-17T16:47:22.510Z"
+    "updatedAt": "2026-12-17T20:50:10.273Z"
+  },
+  {
+    "slug": "cotoov",
+    "platform": "kick",
+    "live": false,
+    "viewers": 0,
+    "thumb": null,
+    "updatedAt": "2026-12-17T20:50:10.279Z"
+  },
+  {
+    "slug": "tatog2",
+    "platform": "kick",
+    "live": false,
+    "viewers": 0,
+    "thumb": null,
+    "updatedAt": "2026-12-17T20:50:10.315Z"
   },
   {
     "slug": "ignaa",
@@ -85,7 +77,15 @@
     "live": false,
     "viewers": 0,
     "thumb": null,
-    "updatedAt": "2026-12-17T16:47:22.511Z"
+    "updatedAt": "2026-12-17T20:50:10.389Z"
+  },
+  {
+    "slug": "peppalex",
+    "platform": "kick",
+    "live": false,
+    "viewers": 0,
+    "thumb": null,
+    "updatedAt": "2026-12-17T20:50:10.475Z"
   },
   {
     "slug": "joeelvzla",
@@ -93,39 +93,7 @@
     "live": false,
     "viewers": 0,
     "thumb": null,
-    "updatedAt": "2026-12-17T16:47:22.563Z"
-  },
-  {
-    "slug": "trotadovzla",
-    "platform": "kick",
-    "live": false,
-    "viewers": 0,
-    "thumb": null,
-    "updatedAt": "2026-12-17T16:47:22.692Z"
-  },
-  {
-    "slug": "viasuss",
-    "platform": "kick",
-    "live": false,
-    "viewers": 0,
-    "thumb": null,
-    "updatedAt": "2026-12-17T16:47:22.747Z"
-  },
-  {
-    "slug": "leiluchy",
-    "platform": "kick",
-    "live": false,
-    "viewers": 0,
-    "thumb": null,
-    "updatedAt": "2026-12-17T16:47:22.752Z"
-  },
-  {
-    "slug": "fachitazz",
-    "platform": "kick",
-    "live": false,
-    "viewers": 0,
-    "thumb": null,
-    "updatedAt": "2026-12-17T16:47:22.794Z"
+    "updatedAt": "2026-12-17T20:50:10.482Z"
   },
   {
     "slug": "maiston",
@@ -133,7 +101,31 @@
     "live": false,
     "viewers": 0,
     "thumb": null,
-    "updatedAt": "2026-12-17T16:47:22.798Z"
+    "updatedAt": "2026-12-17T20:50:10.492Z"
+  },
+  {
+    "slug": "viasuss",
+    "platform": "kick",
+    "live": false,
+    "viewers": 0,
+    "thumb": null,
+    "updatedAt": "2026-12-17T20:50:10.628Z"
+  },
+  {
+    "slug": "trotadovzla",
+    "platform": "kick",
+    "live": false,
+    "viewers": 0,
+    "thumb": null,
+    "updatedAt": "2026-12-17T20:50:10.655Z"
+  },
+  {
+    "slug": "fachitazz",
+    "platform": "kick",
+    "live": false,
+    "viewers": 0,
+    "thumb": null,
+    "updatedAt": "2026-12-17T20:50:10.714Z"
   },
   {
     "slug": "icarito0o",
@@ -141,7 +133,7 @@
     "live": false,
     "viewers": 0,
     "thumb": null,
-    "updatedAt": "2026-12-17T16:47:22.881Z"
+    "updatedAt": "2026-12-17T20:50:10.807Z"
   },
   {
     "slug": "bressser",
@@ -149,15 +141,15 @@
     "live": false,
     "viewers": 0,
     "thumb": null,
-    "updatedAt": "2026-12-17T16:47:22.962Z"
+    "updatedAt": "2026-12-17T20:50:10.809Z"
   },
   {
-    "slug": "magmaparalasnenas",
+    "slug": "leiluchy",
     "platform": "kick",
     "live": false,
     "viewers": 0,
     "thumb": null,
-    "updatedAt": "2026-12-17T16:47:23.023Z"
+    "updatedAt": "2026-12-17T20:50:10.884Z"
   },
   {
     "slug": "gangii",
@@ -165,6 +157,14 @@
     "live": false,
     "viewers": 0,
     "thumb": null,
-    "updatedAt": "2026-12-17T16:47:23.245Z"
+    "updatedAt": "2026-12-17T20:50:10.887Z"
+  },
+  {
+    "slug": "magmaparalasnenas",
+    "platform": "kick",
+    "live": false,
+    "viewers": 0,
+    "thumb": null,
+    "updatedAt": "2026-12-17T20:50:10.971Z"
   }
 ]
